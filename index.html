@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCADA Mobile Connect — Support</title>
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; background: #0c1220; color: #dde6f2; margin: 0; padding: 2rem; line-height: 1.6; }
+  main { max-width: 42rem; margin: 0 auto; }
+  h1 { color: #ff7a1a; font-size: 1.6rem; }
+  h2 { color: #35c5d8; font-size: 1.15rem; margin-top: 2rem; }
+  a { color: #35c5d8; }
+  .card { background: #141c2c; border: 1px solid #2a3547; border-radius: 12px; padding: 1.2rem 1.4rem; margin: 1rem 0; }
+  code { background: #1c2637; padding: 0.1rem 0.4rem; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main>
+<h1>SCADA Mobile Connect — Support</h1>
+<p>A secure mobile window into your SCADA system's thin clients. Your server connections and
+sign-ins live only on your device, protected by certificate pinning and optional biometric lock.</p>
+
+<h2>Getting started</h2>
+<div class="card">
+<p><strong>Add a server:</strong> tap + on the start page. You need three things from your
+SCADA administrator: the server address, the realm name, and which thin client your site uses
+(Mobile Internet Client or Anywhere client).</p>
+<p><strong>Or scan a QR code:</strong> if a colleague shares a server with the in-app share
+feature, tap the scan icon and point at their code. Sign-in details are never included in
+shared codes — you sign in yourself, on your own device.</p>
+<p><strong>First connection:</strong> the first time you connect over HTTPS, the app shows the
+server's certificate fingerprint. Verify it against what your administrator expects, then trust it.
+The app pins that certificate and warns you if it ever changes unexpectedly.</p>
+</div>
+
+<h2>Common questions</h2>
+<div class="card">
+<p><strong>The page stays black or won't load.</strong> Most often this is HTTP basic
+authentication or a realm/client mismatch — the app handles both automatically, but check with
+your administrator that the realm serves the client type you selected (MIC vs Anywhere).</p>
+<p><strong>My password changed and the app won't sign in.</strong> Edit the connection,
+use <em>Clear</em> under the saved sign-in, then connect — you'll get a fresh sign-in prompt.</p>
+<p><strong>Multi-factor authentication.</strong> Accounts enrolled in TOTP cannot use the
+Mobile Internet Client at all — this is a server-side restriction of MIC itself, not the app.
+Use an Anywhere-client connection instead, where the passcode prompt appears in the sign-in page.</p>
+<p><strong>Moving to a new phone.</strong> Connections and sign-ins never sync — they are
+deliberately device-local. Use the export feature (⋯ menu) to carry configurations over, or
+re-scan a shared QR code.</p>
+</div>
+
+<h2>Contact</h2>
+<div class="card">
+<p>Questions or problems: <a href="https://github.com/jborrelli10/scadaconnect-support/issues">open an issue</a>
+and we'll help. Please don't include passwords or server credentials in any report —
+we never need them.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</div>
+</main>
+</body>
+</html>
